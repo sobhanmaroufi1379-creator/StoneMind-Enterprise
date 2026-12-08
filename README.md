@@ -138,11 +138,29 @@ See [`docs/05-limitations.md`](docs/05-limitations.md) for the complete list.
 
 ---
 
-## Screenshots
+## Application Screenshots
 
-Screenshots of the interactive UI and 3D viewport will be added to the [`screenshots/`](screenshots/) folder.
+The following screenshots show the StoneMind Enterprise desktop interface and representative workflows. The images are captured from the application UI.
 
-*(This repository currently contains documentation only. Real application screenshots can be supplied by the author upon request.)*
+### Dashboard & 3D View
+
+| Main Dashboard | 3D Stone-Block View |
+|:---:|:---:|
+| ![StoneMind dashboard](screenshots/dashboard.png) | ![3D stone-block visualization](screenshots/3d-view.png) |
+
+### Machine & Product Management
+
+| Machine Catalog | Product Management |
+|:---:|:---:|
+| ![Machine catalog](screenshots/machine-catalog.png) | ![Product management](screenshots/products.png) |
+
+### Optimization & Manufacturing Output
+
+| Cutting Optimization | G-code Output |
+|:---:|:---:|
+| ![Optimization results showing valid scenarios](screenshots/optimization.png) | ![G-code output interface](screenshots/gcode-output.png) |
+
+All screenshots are available in the [`screenshots/`](screenshots/) directory.
 
 ---
 
